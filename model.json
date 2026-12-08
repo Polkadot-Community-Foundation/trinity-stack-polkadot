@@ -8,19 +8,19 @@
       "role": "Relay",
       "genesisHash": "0x91b171bb158e2d3848fa23a9f1c25182fb8e20313b2c1eb49219da7a70ce90c3",
       "rpc": [
-        "wss://rpc.polkadot.io",
-        "wss://polkadot-rpc.n.dwellir.com",
         "wss://polkadot-rpc.publicnode.com",
-        "wss://polkadot.api.onfinality.io/public-ws",
+        "wss://polkadot-rpc.n.dwellir.com",
         "wss://polkadot.gatotech.network",
         "wss://rpc-polkadot.helixstreet.io",
+        "wss://rpc.interweb-it.com/polkadot",
+        "wss://polkadot-mainnet.linkpool.com",
         "wss://rpc-polkadot.luckyfriday.io",
-        "wss://rpc-polkadot.stakeworld.io",
-        "wss://rpc.interweb-it.com/polkadot"
+        "wss://rpc.polkadot.io",
+        "wss://rpc-polkadot.stakeworld.io"
       ],
       "lightSpec": {
-        "url": "https://stack.api.pcf.network/chainspecs/polkadot.ab15c67e9d30.smol.json",
-        "sha256": "0xab15c67e9d30714ab71cd7fc5ab53b06e4fe854bb118d62f65f7a1b9b8d1a375"
+        "url": "https://stack.api.pcf.network/chainspecs/polkadot.82f4a0f5f753.smol.json",
+        "sha256": "0x82f4a0f5f753829b2497d079a90764bb97873ee6cc213c2bef31cbf2e860b4b6"
       },
       "fullSpec": {
         "url": "https://raw.githubusercontent.com/paritytech/polkadot-sdk/9d0dc6e8fbb13174663abb4001e369f2a69f357a/polkadot/node/service/chain-specs/polkadot.json",
@@ -32,15 +32,24 @@
       "paraId": 1000,
       "genesisHash": "0x68d56f15f85d3136970ec16946040bc1752654e906147f7e43e9d539d7c3de2f",
       "rpc": [
-        "wss://asset-hub-rpc-mercury.api.pcf.network",
-        "wss://asset-hub-rpc-venus.api.pcf.network",
-        "wss://polkadot-asset-hub-rpc.polkadot.io",
         "wss://asset-hub-polkadot-rpc.n.dwellir.com",
+        "wss://asset-hub-polkadot-2-rpc.n.dwellir.com",
+        "wss://asset-hub-polkadot-3-rpc.n.dwellir.com",
         "wss://asset-hub-polkadot.gatotech.network",
         "wss://rpc-asset-hub-polkadot.helixstreet.io",
+        "wss://node1.rpc-asset-hub-polkadot.helixstreet.io",
+        "wss://node2.rpc-asset-hub-polkadot.helixstreet.io",
+        "wss://polkadot-mainnet-asset-hub-pruned.linkpool.com",
+        "wss://polkadot-mainnet-asset-hub-pruned-sec.linkpool.com",
         "wss://rpc-asset-hub-polkadot.luckyfriday.io",
+        "wss://rpc.assethub-polkadot.nodestake.org",
+        "wss://polkadot-assethub-rpc.obis.dev",
+        "wss://statemint.api.onfinality.io/public-ws",
+        "wss://polkadot-asset-hub-rpc.polkadot.io",
+        "wss://asset-hub-polkadot-rpc.rotko.net",
+        "wss://asset-hub.selvagelabs.io",
         "wss://rpc-asset-hub-polkadot.stakeworld.io",
-        "wss://statemint.api.onfinality.io/public-ws"
+        "wss://asset-hub-polkadot.p.rpc.turboflakes.io"
       ],
       "lightSpec": {
         "url": "https://stack.api.pcf.network/chainspecs/asset-hub-polkadot.d651325f7db3.smol.json",
@@ -56,12 +65,14 @@
       "paraId": 1004,
       "genesisHash": "0x67fa177a097bfa18f77ea95ab56e9bcdfeb0e5b8a40e46298bb93e16b6fc5008",
       "rpc": [
-        "wss://people-rpc-earth.api.pcf.network",
-        "wss://people-rpc-mars.api.pcf.network",
-        "wss://polkadot-people-rpc.polkadot.io",
         "wss://people-polkadot-rpc.n.dwellir.com",
+        "wss://people-polkadot-2-rpc.n.dwellir.com",
         "wss://rpc-people-polkadot.luckyfriday.io",
-        "wss://rpc-people-polkadot.stakeworld.io"
+        "wss://polkadot-people-rpc.polkadot.io",
+        "wss://people-polkadot.rotko.net",
+        "wss://rpc-people-polkadot.stakeworld.io",
+        "wss://rpc2-people-polkadot.stakeworld.io",
+        "wss://rpc3-people-polkadot.stakeworld.io"
       ],
       "statementStore": true,
       "lightSpec": {
@@ -78,11 +89,12 @@
       "paraId": 1010,
       "genesisHash": "0x2761c95259d59e55ae3daf756c1413b46e45a5a2987299f8ef8e5d8e4776cbc4",
       "rpc": [
-        "wss://bulletin-rpc-jupiter.api.pcf.network",
-        "wss://bulletin-rpc-saturn.api.pcf.network",
+        "wss://bulletin-polkadot-rpc.n.dwellir.com",
+        "wss://rpc-bulletin-polkadot.helixstreet.io",
+        "wss://rpc.interweb-it.com/bulletin-polkadot",
+        "wss://polkadot-mainnet-bulletin.linkpool.com",
         "wss://bulletin-rpc.polkadot.io",
-        "wss://rpc-bulletin.luckyfriday.io",
-        "wss://rpc.interweb-it.com/bulletin-polkadot"
+        "wss://bulletin-polkadot-rpc.rotko.net"
       ],
       "lightSpec": {
         "url": "https://stack.api.pcf.network/chainspecs/bulletin-polkadot.b3239b829231.smol.json",
@@ -110,7 +122,7 @@
     {
       "kind": "stun",
       "urls": [
-        "stun:turn.api.pcf.network:3478"
+        "stun:stun.cloudflare.com:3478"
       ]
     },
     {
@@ -128,8 +140,7 @@
         "wss://rpc.interweb-it.com/bulletin-polkadot-col",
         "wss://bulletin.tservices.es:30549",
         "wss://bulletin.rubynodes.io",
-        "wss://bulletin.amperfix.de",
-        "wss://bulletin-rpc-jupiter.api.pcf.network"
+        "wss://bulletin.amperfix.de"
       ]
     },
     {
@@ -186,5 +197,5 @@
     "chain": "People",
     "instance": 0
   },
-  "validUntil": 1802691853
+  "validUntil": 1804513835
 }

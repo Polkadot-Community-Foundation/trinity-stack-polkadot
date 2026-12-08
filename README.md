@@ -16,15 +16,19 @@ polkadotapp://stack?key=0xdcddb708759dade2e3850368ce0add2072f424ba53f1a2128f3339
 
 The descriptor is signed with the stack's key `0xdcddb708759dade2e3850368ce0add2072f424ba53f1a2128f3339d646cffe28`, which readers holding the pointer check.
 
-The RPC lists hold every public endpoint that reports the chain's genesis hash, has a finalized head within 50 blocks
-of the best one seen, and serves both the `chainHead_v1` and the legacy `state_*`/`author_*` methods. People endpoints
-also serve the statement store, because the descriptor marks that chain `statementStore`.
+The RPC lists are the nodes PCF's apps use for each chain: public endpoints that report the chain's genesis hash, are
+fresh, take bursts of reads without rate limiting, and serve both the `chainHead_v1` and the legacy
+`state_*`/`author_*` methods. People endpoints also serve the statement store, because the descriptor marks that
+chain `statementStore`, and Bulletin endpoints take 2.5 MiB requests. Endpoints whose URL carries an access token are
+left out, since this repository is public.
 
 The `hop` list holds the Bulletin collators whose public RPC reaches the collator itself: on every connection
 `system_localPeerId` is the collator's peer id and `system_nodeRoles` is `Authority`, the `hop_*` methods are served,
 and a 2,000,000-byte `hop_submit` reaches the node. Each URL is one node, because a HOP blob stays on the node that
-received it. PCF's Bulletin node comes last: it serves HOP but, not being a collator, never promotes unclaimed data
-to the chain.
+received it.
+
+`stun` names the public STUN server of the TURN provider behind `turn`; relayed candidates come from `turn`, which
+issues short-lived credentials.
 
 ## Files
 
